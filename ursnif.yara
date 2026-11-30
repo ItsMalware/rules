@@ -10,7 +10,7 @@ Hash = "232c8d4a53620fa6d5c296eebc014ea0cee78e54f9ac5707eefa08cf2bc29891"
 strings:
 $pdb_1 = "LnfjionJHijejLKok03ro0jfdskkLljf.pdb" fullword nocase wide ascii
 $pdb_2 =  "InventWord.pdb" fullword nocase wide ascii
-$pbd_3 ="golead.pdb"
+$pdb_3 = "golead.pdb" fullword nocase wide ascii
 $str_1 =  "axppwpp" fullword nocase wide ascii
 $str_2 = "ole32.dll" fullword nocase wide ascii
 $str_3 = "snow %d  Order %srec" nocase wide ascii
